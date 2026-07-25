@@ -1,3 +1,4 @@
+This was part of an exam(i useed this to study for my resit)
 # WPF Restaurant Odisee — completed project
 
 The starter project contained deliberately incomplete code across the domain classes, CSV functions, and event handlers. The corrected version builds for `.NET 8.0-windows` with no errors or warnings.
